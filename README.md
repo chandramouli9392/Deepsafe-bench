@@ -1,209 +1,292 @@
-# DeepSafe
+\<div align="center">
 
-**Do deepfake detectors actually work? We tested 24 of them.**
+# 👋 Hi, I'm Chandramouli Boppana
 
-![Models](https://img.shields.io/badge/detectors-24-047857)
-![Generators](https://img.shields.io/badge/generators-411-047857)
-![Samples](https://img.shields.io/badge/samples-15%2C499-047857)
-![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-orange)
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=00C2FF&center=true&vCenter=true&width=750&lines=AI%2FML+Engineer;Generative+AI+Enthusiast;Deepfake+Detection+%26+AI+Safety;Building+Intelligent+AI+Solutions](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=23\&pause=1000\&color=00C2FF\&center=true\&vCenter=true\&width=750\&lines=AI%2FML+Engineer;Generative+AI+Enthusiast;Deepfake+Detection+%26+AI+Safety;Building+Intelligent+AI+Solutions)" alt="Typing SVG" />
 
-The short answer: not as well as the papers say. Our ensemble of 19 published
-detectors catches **66% of fake media**, and only **7% of Sora video**. This
-repository has the code, the data, and the numbers, so you can check that
-yourself rather than take our word for it.
+### AI/ML Engineer | Generative AI | Deep Learning | Computer Vision
 
-DeepSafe does three things:
+\<p>
+&#x20; \<a href="[https://github.com/chandramouli9392](https://github.com/chandramouli9392)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-chandramouli9392-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-chandramouli9392-181717?style=for-the-badge\&logo=github)" />
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/chandramouli-boppana33/](https://www.linkedin.com/in/chandramouli-boppana33/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />
+&#x20; \</a>
+&#x20; \<a href="[https://sparkly-pony-56a169.netlify.app/](https://sparkly-pony-56a169.netlify.app/)">
+&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-Visit-00C2FF?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit-00C2FF?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
-| | |
-|---|---|
-| **Detect** | Run 24 models over a file and get one calibrated verdict. |
-| **Evaluate** | Score any detector across 411 AI generators and see where it breaks. |
-| **Adapt** | Retrain on your own labeled data, then find out whether it actually generalized. |
+\<img src="[https://komarev.com/ghpvc/?username=chandramouli9392&label=Profile%20Views&color=blueviolet&style=flat](https://komarev.com/ghpvc/?username=chandramouli9392\&label=Profile%20Views\&color=blueviolet\&style=flat)" />
 
-Free for research, education, and personal use.
+\</div>
 
-## Why this exists
+---
 
-Published deepfake detectors report near-perfect accuracy. Most of that accuracy
-does not survive contact with a generator the model has not seen.
+## 🚀 About This Repository
 
-Here is our own ensemble of 19 published detectors, on 15,499 held-out samples:
+**DeepSafe Bench** is a research-oriented benchmarking platform designed to evaluate how effectively deepfake detection models identify AI-generated and manipulated media.
 
-- **Recall on fakes: 66.2%**
-- **False positive rate on real media: 6.5%**
+This repository is my fork of the original [DeepSafe Bench](https://github.com/deepsafehq/deepsafe-bench) project. I am using it to explore AI-generated media detection, model evaluation, and AI safety.
 
-A third of fake media walks straight through. And the failures are not evenly
-distributed:
+The project provides tools to:
 
-| Generator | Caught |
-|---|---|
-| Hunyuan (video) | **1.7%** |
-| Sora (video) | **7.0%** |
-| Veo (video) | **8.0%** |
-| Kling (video) | **12.0%** |
-| Stable Diffusion 1.4 (image) | 100% |
-| Midjourney v5 (image) | 100% |
-| GLIDE (image) | 100% |
+- 🔍 **Detect:** Run multiple deepfake detection models on media files.
+- 📊 **Evaluate:** Benchmark detectors against samples from hundreds of AI generators.
+- 🧠 **Adapt:** Retrain detection ensembles using custom labeled datasets and evaluate generalization.
 
-The stack is near-perfect on the 2022-2023 diffusion models the literature was
-built around, and close to blind on the video generators people actually worry
-about today.
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Project-AI%20Safety-blue?style=flat-square](https://img.shields.io/badge/Project-AI%20Safety-blue?style=flat-square)" />
+&#x20; \<img src="[https://img.shields.io/badge/Domain-Deepfake%20Detection-purple?style=flat-square](https://img.shields.io/badge/Domain-Deepfake%20Detection-purple?style=flat-square)" />
+&#x20; \<img src="[https://img.shields.io/badge/Focus-Research%20%26%20Benchmarking-green?style=flat-square](https://img.shields.io/badge/Focus-Research%20%26%20Benchmarking-green?style=flat-square)" />
+\</p>
 
-Ensemble AUC, held out: image 0.9466, audio 0.8290, **video 0.6694**. Those are
-lower than the cross-validated numbers from meta-learner training (0.9705 /
-0.8748 / 0.8898), and that gap is itself the finding. Cross-validated scores on
-the training distribution overstate what a detector does in the wild.
+---
 
-Almost nobody publishes this. Papers compare against three or four baselines on
-one or two datasets because getting baselines to run is genuinely brutal, not
-because researchers are careless.
+## 🎯 Problem Statement
 
-DeepSafe exists so that stops being the bottleneck. Full numbers are in
-[BENCHMARK.md](BENCHMARK.md), and [REPRODUCING.md](REPRODUCING.md) shows how to
-check every one of them, starting with a 30-second version that needs no GPU,
-no download and no account.
+With the rapid advancement of generative AI, realistic synthetic images, videos, and audio can be created using modern AI models.
 
-## What you get
+Traditional deepfake detection systems often report high accuracy during testing but may perform poorly when encountering media generated by unfamiliar models.
 
-```bash
-pip install deepsafe-bench
-```
+DeepSafe Bench addresses this challenge by providing a common benchmarking framework to evaluate detection performance across multiple modalities and AI generators.
 
-That install has **no dependencies**. Two of the three verbs work immediately:
+### Key Benchmark Findings
 
-```bash
-# Reproduce any published number, no media and no GPU required
-deepsafe eval --baseline ensemble --modality video
-deepsafe eval --list-baselines
+The original project's reported ensemble evaluation includes:
 
-# Score your own detector: any .py exposing predict(path) -> float
-deepsafe eval --model my_detector.py --tier small --out ./results
+| Metric                | Reported Result |
+| --------------------- | --------------: |
+| Fake media recall     |           66.2% |
+| False positive rate   |            6.5% |
+| Sora video detection  |            7.0% |
+| Veo video detection   |            8.0% |
+| Kling video detection |           12.0% |
+| Held-out image AUC    |          0.9466 |
+| Held-out audio AUC    |          0.8290 |
+| Held-out video AUC    |          0.6694 |
 
-# Adapt the ensemble to your labeled data, then find out if it generalized
-deepsafe fit --tier 1
-```
+*Note: These are findings reported by the original DeepSafe Bench project, not independent experimental results produced by this fork.*
 
-`eval` always reports in-distribution and held-out-generator performance
-separately. That separation is not configurable.
+---
 
-`fit` splits **by generator, not by sample**, and reports what happened on
-generators it never trained on. On our own data it correctly flags that the
-refit overfits: in-distribution AUC 0.9566, held-out 0.9097, against a
-single-best-detector baseline of 0.9221. It is built to catch your overfitting,
-not to flatter it.
+## ⚙️ Technologies Used
 
-`deepsafe detect` needs the models loaded, which means the `[server]` extra and
-roughly 20 GB of VRAM:
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,typescript,react,nextjs,fastapi,postgres,sqlite,bash,git,github](https://skillicons.dev/icons?i=python,typescript,react,nextjs,fastapi,postgres,sqlite,bash,git,github)" />
+\</p>
 
-```bash
-git clone https://github.com/deepsafehq/deepsafe-bench.git
-cd deepsafe-bench
-bash setup.sh          # pulls ~44 GB of weights and model code from HuggingFace
-```
+### Core Technologies
 
-No HuggingFace token is needed; the weights are public. Then start the stack:
+- **Programming:** Python, TypeScript, JavaScript
+- **AI/ML:** Deep Learning, Machine Learning, Model Evaluation
+- **Computer Vision:** Image and Video Analysis
+- **Backend:** FastAPI, Python APIs
+- **Frontend:** React, Next.js
+- **Database:** SQLite and supported database integrations
+- **Development:** Git, GitHub, Shell Scripting
 
-```bash
-# Terminal 1: the models
-cd apps/inference && PYTHONPATH=.:../../packages/shared python server.py
+---
 
-# Terminal 2: the API. Runs with no configuration at all, using SQLite and
-# no auth, which is what you want locally.
-cd apps/gateway && PYTHONPATH=.:../../packages/shared uvicorn main:app --port 8000
+## 🧠 Detection Models
 
-# Terminal 3: the web UI at http://localhost:3000
-cd apps/web && pnpm install && pnpm dev
-```
+The original project integrates 24 models and provenance systems across different media categories.
 
-Interactive API docs are served at `http://localhost:8000/docs`.
+| Category        | Count | Examples                              |
+| --------------- | ----: | ------------------------------------- |
+| Image Detection |     7 | NPR, AIDE, Universal, FSD             |
+| Video Detection |     9 | FakeSTormer, SBI, RECCE, MINTIME      |
+| Audio Detection |     3 | ShiftySpeech, SafeEar, Nes2Net        |
+| Provenance      |     5 | C2PA, TrustMark, AudioSeal, VideoSeal |
 
-**Before exposing any of this to a network**, set `DEEPSAFE_REQUIRE_AUTH=true`
-and `DEEPSAFE_ENV=production`. Auth is off by default so a local install works
-immediately; production mode requires both auth and a real `DATABASE_URL` and
-refuses to start without them.
+---
 
-### Fine-tuning coverage
+## 🔬 Main Features
 
-Tier 1 (ensemble refit, CPU) covers the whole stack. Tiers 2 and 3 need a GPU
-and are implemented per model; **9 of 19 detection models have a verified
-path**, the rest raise a pointer to upstream training instructions:
+### 1. Deepfake Detection
 
-```python
-from deepsafe.fit_gpu import support_table
-print(support_table())
-```
+Run multiple detection models on media files and obtain a combined evaluation.
 
-Adding an adapter for one of the remaining 10 is the best-scoped contribution
-available. See [CONTRIBUTING.md](CONTRIBUTING.md).
+### 2. Model Benchmarking
 
-## Models
+Evaluate detection systems across different AI-generated media datasets.
 
-| Modality | Count | Models |
-|---|---|---|
-| Image | 7 | NPR, Yermandy, Universal, AIDE, FSD, Effort, CO-SPY |
-| Video | 9 | FakeSTormer, SBI, DFD-FCG, PwTF-DVD, LipFD, RECCE, MINTIME, NPR-Video, UnivFD-Video |
-| Audio | 3 | ShiftySpeech, SafeEar, Nes2Net |
-| Provenance | 5 | C2PA, SDXL Watermark, TrustMark, AudioSeal, VideoSeal |
+### 3. Generalization Evaluation
 
-All 24 run in a single process with one CUDA context. Model code and weights are
-mirrored on HuggingFace so setup keeps working after upstream repositories and
-paper download links rot, which in this field they reliably do. The ensemble
-meta-learners are published separately at
-[deepsafe/ensemble](https://huggingface.co/deepsafe/ensemble); unlike the models
-they are first-party.
+Compare in-distribution and held-out-generator performance to understand how well models generalize.
 
-Every model is the work of its original authors under its own license. See
-[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), which includes an unconditional
-takedown policy.
+### 4. Model Adaptation
 
-## Setup
+Fine-tune supported detection models using custom labeled datasets.
+
+### 5. Research Reproducibility
+
+Reproduce reported benchmark results using the provided evaluation commands and documentation.
+
+---
+
+## 🛠️ Installation and Setup
+
+### Prerequisites
+
+The full detection lineup requires:
+
+- Python 3.11 or 3.12
+- NVIDIA GPU with at least 24 GB VRAM
+- NVIDIA driver 535+
+- CUDA 12.1+
+
+CPU execution is supported for certain evaluation workflows.
+
+### Clone the Repository
 
 ```bash
-git clone https://github.com/deepsafehq/deepsafe-bench.git
-cd deepsafe-bench
+git clone https://github.com/chandramouli9392/Deepsafe-bench.git
+
+cd Deepsafe-bench
+```
+
+### Install the Project
+
+```bash
 bash setup.sh
 ```
 
-Requires a CUDA GPU with 24 GB or more of VRAM for the full lineup, NVIDIA driver
-535+, CUDA 12.1+, and Python 3.11 or 3.12. Blackwell (sm_120) is not supported.
+### Run Evaluation
 
-`eval` against a stub detector and the small dataset tier runs on CPU.
+```bash
+deepsafe eval --baseline ensemble --modality video
+```
 
-## Limitations
+### List Available Baselines
 
-Read these before trusting any output.
+```bash
+deepsafe eval --list-baselines
+```
 
-- **Detection does not generalize.** Expect a large drop on any generator absent
-  from the training distribution. This is a property of the field, not a bug in
-  this implementation.
-- **Not suitable for high-stakes decisions.** Do not use this to accuse a person
-  of anything. A confident score is not evidence.
-- **Audio is weakest outside English.** See the multilingual numbers above.
-- **Provenance signals are stronger than detection**, when present. A C2PA
-  manifest or a watermark is real evidence; a model score is an estimate.
+For complete installation instructions and additional commands, refer to the original project's documentation.
 
-## Origins
+---
 
-DeepSafe began as
-**[siddharthksah/DeepSafe](https://github.com/siddharthksah/DeepSafe)**, an
-MIT-licensed detection platform that put several models behind one API. That
-project is still there, still MIT, and is where this one came from.
+## 📂 Repository Structure
 
-This repository is a separate, newer effort with a different question behind
-it. The original asked how to run many detectors together; this one asks
-whether doing so actually works, and publishes the answer including the parts
-that do not flatter the field.
+```text
+Deepsafe-bench/
+│
+├── apps/
+│   ├── inference/
+│   ├── gateway/
+│   └── web/
+│
+├── deploy/
+├── docs/
+├── eval/
+├── examples/
+├── infrastructure/
+├── packages/
+│   └── shared/
+│
+├── scripts/
+├── src/
+│   └── deepsafe/
+│
+├── tests/
+│
+├── BENCHMARK.md
+├── README.md
+├── REPRODUCING.md
+├── CONTRIBUTING.md
+├── LICENSE
+└── setup.sh
+```
 
-## License
+---
 
-[PolyForm Noncommercial 1.0.0](LICENSE). Free for research, education, personal
-projects, and use by nonprofits, educational institutions, and government
-bodies. Commercial use is not permitted.
+## ⚠️ Limitations
 
-This is a source-available license, not an OSI-approved open source license.
+- Deepfake detectors may not generalize to previously unseen AI generators.
+- Detection performance varies across images, videos, and audio.
+- The full detection lineup requires significant GPU resources.
+- Model predictions should not be treated as definitive proof of manipulation.
+- The project is not intended for high-stakes decisions or accusations against individuals.
 
-## Citation
+---
 
-See [CITATION.cff](CITATION.cff), or use GitHub's "Cite this repository" button.
-`deepsafe eval` also writes a `CITATIONS.bib` next to every report containing
-entries for DeepSafe and for every model it ran.
+## 👨‍💻 About Me
+
+\<img align="right" alt="Coding" width="180" src="[https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)" />
+
+I'm **Chandramouli Boppana**, a Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning at **Mohan Babu University**.
+
+I'm passionate about building intelligent applications using AI, Machine Learning, Deep Learning, Computer Vision, and Generative AI.
+
+Currently exploring:
+
+- Generative AI and Large Language Models
+- Deep Learning and Computer Vision
+- AI Agents and RAG Systems
+- AI Safety and Deepfake Detection
+- Real-world AI/ML applications
+
+\<br clear="right"/>
+
+### 🎓 Education
+
+- B.Tech – Computer Science and Engineering (AI/ML), Mohan Babu University
+- Minor in Generative AI & Machine Learning, IIT Patna
+
+---
+
+## 🏆 Achievements & Highlights
+
+- Selected for Amazon ML Summer School 2026 – Top 3,000 from 32,000+ applicants.
+- Generative AI Intern at Aatonovaz Technologies.
+- Patent Innovator – Emovert, AI-Driven Mental Well-Being and Personalization System.
+- ServiceNow Certified System Administrator.
+- 360+ problems solved on LeetCode.
+
+---
+
+## 📊 GitHub Statistics
+
+\<div align="center">
+
+\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=chandramouli9392&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=chandramouli9392\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
+
+\<img height="165" src="[https://github-readme-streak-stats.herokuapp.com/?user=chandramouli9392&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=chandramouli9392\&theme=tokyonight\&hide_border=true)" />
+
+\<img width="70%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=chandramouli9392&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=chandramouli9392\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+
+\</div>
+
+---
+
+## 🌐 Connect With Me
+
+\<p align="center">   \<a href="[https://github.com/chandramouli9392](https://github.com/chandramouli9392)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/chandramouli-boppana33/](https://www.linkedin.com/in/chandramouli-boppana33/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://sparkly-pony-56a169.netlify.app/](https://sparkly-pony-56a169.netlify.app/)">     \<img src="[https://img.shields.io/badge/Portfolio-00C2FF?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-00C2FF?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />   \</a>   \<a href="[https://leetcode.com/u/ChandramouliBoppana/](https://leetcode.com/u/ChandramouliBoppana/)">     \<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" />   \</a> \</p>
+
+---
+
+## 🙏 Acknowledgements
+
+This repository is a fork of the original **DeepSafe Bench** project.
+
+Special thanks to the original developers and research contributors for making the code, benchmark data, and documentation available.
+
+- Original Repository: [https://github.com/deepsafehq/deepsafe-bench](https://github.com/deepsafehq/deepsafe-bench)
+- Original Project Documentation: [https://deepsafehq.github.io/deepsafe-bench/](https://deepsafehq.github.io/deepsafe-bench/)
+
+Please refer to the original repository for licensing, third-party model credits, and citation requirements.
+
+---
+
+\<div align="center">
+
+### ⭐ If you find this project interesting, consider starring the repository!
+
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=00C2FF&center=true&vCenter=true&width=600&lines=Keep+Learning+%F0%9F%9A%80;Keep+Building+%F0%9F%92%BB;Keep+Innovating+with+AI+%F0%9F%A4%96](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=18\&pause=1000\&color=00C2FF\&center=true\&vCenter=true\&width=600\&lines=Keep+Learning+%F0%9F%9A%80;Keep+Building+%F0%9F%92%BB;Keep+Innovating+with+AI+%F0%9F%A4%96)" alt="Footer Animation" />
+
+**Made with ❤️ by Chandramouli Boppana**
+
+\</div>
