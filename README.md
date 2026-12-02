@@ -1,6 +1,4 @@
-from pathlib import Path
-
-readme = r'''<div align="center">
+'''<div align="center">
 
 # 👋 Hi, I'm Chandramouli Boppana
 
@@ -261,6 +259,4 @@ Please refer to the original repository for licensing, third-party model credits
 </div>
 '''
 
-output_path = Path("/mnt/data/README.md")
-output_path.write_text(readme, encoding="utf-8")
-print(f"Created {output_path} ({len(readme.splitlines())} lines)")
+
