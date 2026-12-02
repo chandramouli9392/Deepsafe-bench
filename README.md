@@ -1,32 +1,26 @@
-\<div align="center">
+from pathlib import Path
+
+readme = r'''<div align="center">
 
 # 👋 Hi, I'm Chandramouli Boppana
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=00C2FF&center=true&vCenter=true&width=750&lines=AI%2FML+Engineer;Generative+AI+Enthusiast;Deepfake+Detection+%26+AI+Safety;Building+Intelligent+AI+Solutions](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=23\&pause=1000\&color=00C2FF\&center=true\&vCenter=true\&width=750\&lines=AI%2FML+Engineer;Generative+AI+Enthusiast;Deepfake+Detection+%26+AI+Safety;Building+Intelligent+AI+Solutions)" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=00C2FF&center=true&vCenter=true&width=750&lines=AI%2FML+Engineer;Generative+AI+Enthusiast;Deepfake+Detection+%26+AI+Safety;Building+Intelligent+AI+Solutions" alt="Typing SVG" />
 
 ### AI/ML Engineer | Generative AI | Deep Learning | Computer Vision
 
-\<p>
-&#x20; \<a href="[https://github.com/chandramouli9392](https://github.com/chandramouli9392)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-chandramouli9392-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-chandramouli9392-181717?style=for-the-badge\&logo=github)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/chandramouli-boppana33/](https://www.linkedin.com/in/chandramouli-boppana33/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />
-&#x20; \</a>
-&#x20; \<a href="[https://sparkly-pony-56a169.netlify.app/](https://sparkly-pony-56a169.netlify.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-Visit-00C2FF?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit-00C2FF?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+<a href="https://github.com/chandramouli9392"><img src="https://img.shields.io/badge/GitHub-chandramouli9392-181717?style=for-the-badge&logo=github" /></a>
+<a href="https://www.linkedin.com/in/chandramouli-boppana33/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" /></a>
+<a href="https://sparkly-pony-56a169.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-00C2FF?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 
-\<img src="[https://komarev.com/ghpvc/?username=chandramouli9392&label=Profile%20Views&color=blueviolet&style=flat](https://komarev.com/ghpvc/?username=chandramouli9392\&label=Profile%20Views\&color=blueviolet\&style=flat)" />
+<img src="https://komarev.com/ghpvc/?username=chandramouli9392&label=Profile%20Views&color=blueviolet&style=flat" />
 
-\</div>
+</div>
 
 ---
 
 ## 🚀 About This Repository
 
-**DeepSafe Bench** is a research-oriented benchmarking platform designed to evaluate how effectively deepfake detection models identify AI-generated and manipulated media.
+**DeepSafe Bench** is a research-oriented benchmarking platform for evaluating how effectively deepfake detection models identify AI-generated and manipulated media.
 
 This repository is my fork of the original [DeepSafe Bench](https://github.com/deepsafehq/deepsafe-bench) project. I am using it to explore AI-generated media detection, model evaluation, and AI safety.
 
@@ -36,54 +30,50 @@ The project provides tools to:
 - 📊 **Evaluate:** Benchmark detectors against samples from hundreds of AI generators.
 - 🧠 **Adapt:** Retrain detection ensembles using custom labeled datasets and evaluate generalization.
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Project-AI%20Safety-blue?style=flat-square](https://img.shields.io/badge/Project-AI%20Safety-blue?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/Domain-Deepfake%20Detection-purple?style=flat-square](https://img.shields.io/badge/Domain-Deepfake%20Detection-purple?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/Focus-Research%20%26%20Benchmarking-green?style=flat-square](https://img.shields.io/badge/Focus-Research%20%26%20Benchmarking-green?style=flat-square)" />
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Project-AI%20Safety-blue?style=flat-square" />
+  <img src="https://img.shields.io/badge/Domain-Deepfake%20Detection-purple?style=flat-square" />
+  <img src="https://img.shields.io/badge/Focus-Research%20%26%20Benchmarking-green?style=flat-square" />
+</p>
 
 ---
 
 ## 🎯 Problem Statement
 
-With the rapid advancement of generative AI, realistic synthetic images, videos, and audio can be created using modern AI models.
+Generative AI can create realistic synthetic images, videos, and audio. Traditional deepfake detectors may perform well on familiar datasets but struggle with media generated by unfamiliar models.
 
-Traditional deepfake detection systems often report high accuracy during testing but may perform poorly when encountering media generated by unfamiliar models.
-
-DeepSafe Bench addresses this challenge by providing a common benchmarking framework to evaluate detection performance across multiple modalities and AI generators.
+DeepSafe Bench provides a common framework to evaluate detection performance across multiple modalities and AI generators.
 
 ### Key Benchmark Findings
 
-The original project's reported ensemble evaluation includes:
+The following figures are reported by the **original DeepSafe Bench project**:
 
-| Metric                | Reported Result |
-| --------------------- | --------------: |
-| Fake media recall     |           66.2% |
-| False positive rate   |            6.5% |
-| Sora video detection  |            7.0% |
-| Veo video detection   |            8.0% |
-| Kling video detection |           12.0% |
-| Held-out image AUC    |          0.9466 |
-| Held-out audio AUC    |          0.8290 |
-| Held-out video AUC    |          0.6694 |
+| Metric | Reported result |
+|---|---:|
+| Fake media recall | 66.2% |
+| False positive rate | 6.5% |
+| Sora video detection | 7.0% |
+| Veo video detection | 8.0% |
+| Kling video detection | 12.0% |
+| Held-out image AUC | 0.9466 |
+| Held-out audio AUC | 0.8290 |
+| Held-out video AUC | 0.6694 |
 
-*Note: These are findings reported by the original DeepSafe Bench project, not independent experimental results produced by this fork.*
+*These are original-project benchmark findings, not independent experimental results produced by this fork.*
 
 ---
 
 ## ⚙️ Technologies Used
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,typescript,react,nextjs,fastapi,postgres,sqlite,bash,git,github](https://skillicons.dev/icons?i=python,typescript,react,nextjs,fastapi,postgres,sqlite,bash,git,github)" />
-\</p>
-
-### Core Technologies
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,typescript,react,nextjs,fastapi,postgres,sqlite,bash,git,github" />
+</p>
 
 - **Programming:** Python, TypeScript, JavaScript
 - **AI/ML:** Deep Learning, Machine Learning, Model Evaluation
 - **Computer Vision:** Image and Video Analysis
-- **Backend:** FastAPI, Python APIs
-- **Frontend:** React, Next.js
+- **Backend:** FastAPI and Python APIs
+- **Frontend:** React and Next.js
 - **Database:** SQLite and supported database integrations
 - **Development:** Git, GitHub, Shell Scripting
 
@@ -91,38 +81,24 @@ The original project's reported ensemble evaluation includes:
 
 ## 🧠 Detection Models
 
-The original project integrates 24 models and provenance systems across different media categories.
+The original project integrates 24 models and provenance systems:
 
-| Category        | Count | Examples                              |
-| --------------- | ----: | ------------------------------------- |
-| Image Detection |     7 | NPR, AIDE, Universal, FSD             |
-| Video Detection |     9 | FakeSTormer, SBI, RECCE, MINTIME      |
-| Audio Detection |     3 | ShiftySpeech, SafeEar, Nes2Net        |
-| Provenance      |     5 | C2PA, TrustMark, AudioSeal, VideoSeal |
+| Category | Count | Examples |
+|---|---:|---|
+| Image detection | 7 | NPR, AIDE, Universal, FSD |
+| Video detection | 9 | FakeSTormer, SBI, RECCE, MINTIME |
+| Audio detection | 3 | ShiftySpeech, SafeEar, Nes2Net |
+| Provenance | 5 | C2PA, TrustMark, AudioSeal, VideoSeal |
 
 ---
 
 ## 🔬 Main Features
 
-### 1. Deepfake Detection
-
-Run multiple detection models on media files and obtain a combined evaluation.
-
-### 2. Model Benchmarking
-
-Evaluate detection systems across different AI-generated media datasets.
-
-### 3. Generalization Evaluation
-
-Compare in-distribution and held-out-generator performance to understand how well models generalize.
-
-### 4. Model Adaptation
-
-Fine-tune supported detection models using custom labeled datasets.
-
-### 5. Research Reproducibility
-
-Reproduce reported benchmark results using the provided evaluation commands and documentation.
+1. **Deepfake detection:** Run multiple detection models on media files and obtain a combined evaluation.
+2. **Model benchmarking:** Evaluate detection systems across AI-generated media datasets.
+3. **Generalization evaluation:** Compare in-distribution and held-out-generator performance.
+4. **Model adaptation:** Fine-tune supported detection models using custom labeled datasets.
+5. **Research reproducibility:** Reproduce reported benchmark results using the provided commands and documentation.
 
 ---
 
@@ -143,17 +119,16 @@ CPU execution is supported for certain evaluation workflows.
 
 ```bash
 git clone https://github.com/chandramouli9392/Deepsafe-bench.git
-
 cd Deepsafe-bench
 ```
 
-### Install the Project
+### Install
 
 ```bash
 bash setup.sh
 ```
 
-### Run Evaluation
+### Run an Evaluation
 
 ```bash
 deepsafe eval --baseline ensemble --modality video
@@ -165,7 +140,7 @@ deepsafe eval --baseline ensemble --modality video
 deepsafe eval --list-baselines
 ```
 
-For complete installation instructions and additional commands, refer to the original project's documentation.
+For complete setup instructions, consult the [original project's documentation](https://deepsafehq.github.io/deepsafe-bench/).
 
 ---
 
@@ -173,12 +148,10 @@ For complete installation instructions and additional commands, refer to the ori
 
 ```text
 Deepsafe-bench/
-│
 ├── apps/
 │   ├── inference/
 │   ├── gateway/
 │   └── web/
-│
 ├── deploy/
 ├── docs/
 ├── eval/
@@ -186,13 +159,10 @@ Deepsafe-bench/
 ├── infrastructure/
 ├── packages/
 │   └── shared/
-│
 ├── scripts/
 ├── src/
 │   └── deepsafe/
-│
 ├── tests/
-│
 ├── BENCHMARK.md
 ├── README.md
 ├── REPRODUCING.md
@@ -205,8 +175,8 @@ Deepsafe-bench/
 
 ## ⚠️ Limitations
 
-- Deepfake detectors may not generalize to previously unseen AI generators.
-- Detection performance varies across images, videos, and audio.
+- Detectors may not generalize to previously unseen AI generators.
+- Performance varies across images, videos, and audio.
 - The full detection lineup requires significant GPU resources.
 - Model predictions should not be treated as definitive proof of manipulation.
 - The project is not intended for high-stakes decisions or accusations against individuals.
@@ -215,21 +185,20 @@ Deepsafe-bench/
 
 ## 👨‍💻 About Me
 
-\<img align="right" alt="Coding" width="180" src="[https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)" />
+<img align="right" alt="Coding" width="180" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
 
 I'm **Chandramouli Boppana**, a Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning at **Mohan Babu University**.
 
 I'm passionate about building intelligent applications using AI, Machine Learning, Deep Learning, Computer Vision, and Generative AI.
 
-Currently exploring:
-
+**Currently exploring:**
 - Generative AI and Large Language Models
 - Deep Learning and Computer Vision
 - AI Agents and RAG Systems
 - AI Safety and Deepfake Detection
 - Real-world AI/ML applications
 
-\<br clear="right"/>
+<br clear="right"/>
 
 ### 🎓 Education
 
@@ -250,43 +219,48 @@ Currently exploring:
 
 ## 📊 GitHub Statistics
 
-\<div align="center">
+<div align="center">
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=chandramouli9392&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=chandramouli9392\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=chandramouli9392&show_icons=true&theme=tokyonight&hide_border=true" />
 
-\<img height="165" src="[https://github-readme-streak-stats.herokuapp.com/?user=chandramouli9392&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=chandramouli9392\&theme=tokyonight\&hide_border=true)" />
+<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=chandramouli9392&theme=tokyonight&hide_border=true" />
 
-\<img width="70%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=chandramouli9392&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=chandramouli9392\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+<img width="70%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chandramouli9392&layout=compact&theme=tokyonight&hide_border=true" />
 
-\</div>
+</div>
 
 ---
 
 ## 🌐 Connect With Me
 
-\<p align="center">   \<a href="[https://github.com/chandramouli9392](https://github.com/chandramouli9392)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/chandramouli-boppana33/](https://www.linkedin.com/in/chandramouli-boppana33/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://sparkly-pony-56a169.netlify.app/](https://sparkly-pony-56a169.netlify.app/)">     \<img src="[https://img.shields.io/badge/Portfolio-00C2FF?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-00C2FF?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />   \</a>   \<a href="[https://leetcode.com/u/ChandramouliBoppana/](https://leetcode.com/u/ChandramouliBoppana/)">     \<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" />   \</a> \</p>
+<p align="center">
+  <a href="https://github.com/chandramouli9392"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/chandramouli-boppana33/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://sparkly-pony-56a169.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-00C2FF?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://leetcode.com/u/ChandramouliBoppana/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+</p>
 
 ---
 
 ## 🙏 Acknowledgements
 
-This repository is a fork of the original **DeepSafe Bench** project.
-
-Special thanks to the original developers and research contributors for making the code, benchmark data, and documentation available.
-
-- Original Repository: [https://github.com/deepsafehq/deepsafe-bench](https://github.com/deepsafehq/deepsafe-bench)
-- Original Project Documentation: [https://deepsafehq.github.io/deepsafe-bench/](https://deepsafehq.github.io/deepsafe-bench/)
+This repository is a fork of the original **[DeepSafe Bench](https://github.com/deepsafehq/deepsafe-bench)** project. Thanks to the original developers and research contributors for making the code, benchmark data, and documentation available.
 
 Please refer to the original repository for licensing, third-party model credits, and citation requirements.
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ### ⭐ If you find this project interesting, consider starring the repository!
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=00C2FF&center=true&vCenter=true&width=600&lines=Keep+Learning+%F0%9F%9A%80;Keep+Building+%F0%9F%92%BB;Keep+Innovating+with+AI+%F0%9F%A4%96](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=18\&pause=1000\&color=00C2FF\&center=true\&vCenter=true\&width=600\&lines=Keep+Learning+%F0%9F%9A%80;Keep+Building+%F0%9F%92%BB;Keep+Innovating+with+AI+%F0%9F%A4%96)" alt="Footer Animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=00C2FF&center=true&vCenter=true&width=600&lines=Keep+Learning+%F0%9F%9A%80;Keep+Building+%F0%9F%92%BB;Keep+Innovating+with+AI+%F0%9F%A4%96" alt="Footer Animation" />
 
 **Made with ❤️ by Chandramouli Boppana**
 
-\</div>
+</div>
+'''
+
+output_path = Path("/mnt/data/README.md")
+output_path.write_text(readme, encoding="utf-8")
+print(f"Created {output_path} ({len(readme.splitlines())} lines)")
